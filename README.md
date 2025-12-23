@@ -71,7 +71,7 @@ pip install -r requirements.txt
 1. **Clone the Repository**:
 
     ```bash
-    git clone https://github.com/8uraj/FLMODEL.git
+    git clone https://github.com/sumitmuley-prog/FLMODEL.git
     cd FLMODEL
     ```
 

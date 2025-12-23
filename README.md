@@ -94,22 +94,4 @@ pip install -r requirements.txt
 
 ---
 
-## 📄 Publications
 
-This research is detailed in our paper:  
-> **Developing a Scalable and Privacy-Preserving Federated Learning Model for Predicting Cardiovascular Diseases**  
-> Authors: Suraj Yelpale, Om Wagh, Rutuja Shinde, Prof. Dr. Pankaj Chandre
-
----
-
-## 🌟 Contributing
-
-We welcome contributions! Please fork the repository, create a new branch, and submit a pull request.
-
----
-
-## 📧 Contact
-
-For questions, feel free to reach out:   
-- **Suraj Yelpale**: [surajyelpale7@gmail.com](mailto:surajyelpale7@gmail.com)
-- **Om Wagh**: [omwagh27004@gmail.com](mailto:omwagh27004@gmail.com) 
